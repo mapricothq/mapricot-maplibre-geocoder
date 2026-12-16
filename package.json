@@ -1,0 +1,62 @@
+{
+  "name": "mapricot-maplibre-geocoder",
+  "version": "0.1.0",
+  "description": "Mapricot address search, autocomplete, and reverse geocoding control for MapLibre GL JS",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "maplibre",
+    "maplibre-gl",
+    "geocoding",
+    "autocomplete",
+    "mapricot",
+    "maps"
+  ],
+  "author": "Mapricot",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@maplibre/maplibre-gl-geocoder": "^1.10.0",
+    "jsdom": "^31.2.0",
+    "maplibre-gl": "^6.22.0",
+    "typescript": "^6.0.3"
+  },
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./adapter": {
+      "types": "./dist/adapter.d.ts",
+      "import": "./dist/adapter.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://mapricot.com/docs/geocoding/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mapricothq/mapricot-maplibre-geocoder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mapricothq/mapricot-maplibre-geocoder/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@maplibre/maplibre-gl-geocoder": "^1.10.0",
+    "maplibre-gl": ">=4 <7"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
