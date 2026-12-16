@@ -9,13 +9,11 @@ A lightweight address and place search control for MapLibre GL JS. It uses the e
 
 ## Install
 
-After the package is published:
+Install from [npm](https://www.npmjs.com/package/mapricot-maplibre-geocoder):
 
 ```sh
 npm install mapricot-maplibre-geocoder @maplibre/maplibre-gl-geocoder maplibre-gl
 ```
-
-Until then, install the local tarball created by `npm pack`, or build this repository.
 
 ## Use with MapLibre GL JS
 
